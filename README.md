@@ -1,1 +1,1 @@
-# reglament.hltrafik
+# reglament-hltrafik
